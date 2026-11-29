@@ -1,168 +1,152 @@
 ---
 name: living-websites
-description: Munirs Maßstab für Websites, Landingpages und Web-Oberflächen, entwickelt am Projekt Antritt (Azubi-Workshops). Lebendig statt statisch, drückbare Knöpfe, Bewegung mit Sinn, Logo mit Bedeutung, psychologisch geprüfte Texte, harter Prüfablauf. Verwenden, sobald Munir eine Website oder Seite baut, umgestaltet, verbessert oder prüfen lässt. Die Regeln des jeweiligen Projekts (CLAUDE.md) gehen immer vor.
+description: A quality bar for websites, landing pages and web UIs that feel alive instead of static. Pressable buttons, motion with a purpose, a logo that tells a story, psychologically checked copy and a strict verification routine (contrast, widths, no-JS, reduced motion). Use when building, redesigning, improving or reviewing a website or page. The project's own rules (CLAUDE.md) always take precedence.
 ---
 
-# Lebendige Webseiten nach dem Antritt-Maßstab
+# Living Websites
 
-*Abgeschlossen am 25.11.2026. Der Skill gibt anderen Projekten Ideen und Struktur mit. Nur auf Munirs ausdrücklichen Wunsch ändern.*
+*German version: [SKILL.de.md](SKILL.de.md)*
 
-Dieser Skill beschreibt, **wie** Munir Websites gebaut haben möchte. Er stammt aus dem Projekt
-Antritt (Azubi-Workshops), das Munir als gelungen
-bezeichnet hat („viel viel besser, sehr sehr gut“). Übernommen wird die **Methode und der
-Qualitätsmaßstab**, nicht das Aussehen von Antritt.
+This skill describes **how** a website should be built so it feels alive, polished and trustworthy.
+It was developed on a real project, *Antritt* (workshops for apprentices), and condensed into a
+method. What carries over is the **method and the quality bar**, not Antritt's look.
 
-## 0. Vorrang: zuerst die Projektregeln lesen
+## 0. Precedence: read the project rules first
 
-1. Die `CLAUDE.md` und `NAECHSTER-SCHRITT.md` des aktuellen Projekts lesen. **Sie gewinnen bei jedem Widerspruch.**
-2. Farben, Logo, Schrift und Texte von Antritt **nicht** übernehmen. Jedes Projekt hat seine eigene Marke.
-3. Die Bewegungsstärke an das Produkt anpassen und vorher sagen, wie stark:
-   - Verkaufsseite, Angebot, junge Zielgruppe: viel Bewegung (Stufe wie Antritt).
-   - Sensible Inhalte, Berichte, Vertrauensprodukte (zum Beispiel Chat-Befund): ruhig, wenig Bewegung. Dort steht das ausdrücklich in der CLAUDE.md.
-   - Lernwerkzeuge (zum Beispiel Jura-Lernakte): Bedienung zuerst, Bewegung nur als Rückmeldung.
-4. Widerspricht etwas aus diesem Skill einer Projektregel: die Projektregel befolgen und den Widerspruch **vorher** in einem Satz nennen.
+1. Read the current project's `CLAUDE.md` and `NEXT-STEP.md` (or similar handoff files). **They win every conflict.**
+2. Do **not** copy colors, logo, fonts or copy from another project. Every project has its own brand.
+3. Match the amount of motion to the product, and say up front how much you plan to use:
+   - Sales page, offer, young audience: lots of motion.
+   - Sensitive content, reports, trust products: calm, little motion.
+   - Learning tools: usability first, motion only as feedback.
+4. If something in this skill contradicts a project rule: follow the project rule and name the conflict in one sentence **before** acting.
 
-## 1. Arbeitsweise mit Munir
+## 1. Working with the user
 
-- **Bedenken vor der Ausführung nennen**, nicht hinterher. Bleibt er bei seinem Auftrag, vollständig ausführen.
-- Fokus statt Überforderung: **immer genau einen nächsten Schritt** nennen, Erledigtes sichtbar abhaken, keine langen gleichrangigen Listen.
-- Gestaltung entscheidet er nach Augenschein: **Varianten zum Umschalten zeigen** (ein kleiner Umschalter auf der echten Seite), nicht beschreiben. Nach der Wahl den Umschalter entfernen.
-- Nach jeder Runde: **alles neu prüfen** (Abschnitt 8) und eine kurze **Liste mit weiterem Verbesserungspotenzial**, nach Wirkung sortiert.
-- Übergabe für neue Fenster pflegen: `CLAUDE.md` (für Claude) und `NAECHSTER-SCHRITT.md` (für Munir) im Projektordner, nach jeder Runde aktualisieren.
-- Nichts veröffentlichen, kaufen oder versenden ohne sein ausdrückliches Ja.
-- **Fertiges sortiert ablegen.** Munir will einen Geschäftsordner auf dem Desktop, in dem alles extrem sortiert ist
-  (nummerierte Hauptordner, `00 START HIER.md` mit Ordnerplan, Namensregeln und Protokoll). Gebaut wird in der
-  Werkstatt, ein Skript kopiert die fertigen Fassungen an ihren Platz (Antritt: `werkzeug/ablage.mjs` →
-  `Desktop\Antritt`). Eine Datei, ein Ort; nichts lose auf dem Desktop; nie löschen, nur ins Archiv.
+- **Raise concerns before executing**, not afterwards. If the user sticks with the request, carry it out fully.
+- Focus instead of overload: **always name exactly one next step**, tick off what is done visibly, avoid long lists of equal-weight items.
+- Design is decided by looking: **show variants with a switch** (a small toggle on the real page) instead of describing them. Remove the toggle once a choice is made.
+- After every round: **re-run all checks** (section 8) and give a short list of further improvements, sorted by impact.
+- Keep handoff files for new sessions up to date after every round: `CLAUDE.md` (for Claude) and a short next-step file (for the user).
+- Never publish, buy or send anything without an explicit yes.
+- **File finished work in an orderly way:** numbered top-level folders, a `00 START HERE.md` with the folder map, naming rules and a log. Build in a workshop folder; a script copies finished versions to their place. One file, one location; nothing loose on the desktop; never delete, only archive.
 
-## 2. Sprache
+## 2. Language
 
-- Deutsch immer mit ä ö ü ß, nie ae oe ue ss.
-- **Keine Gedankenstriche** (– oder — als Satzzeichen). Munir erkennt daran KI-Text. Komma, Doppelpunkt oder Punkt.
-- Geschützte Leerzeichen zwischen Zahl und Einheit (`890 €`, `29,7 %`, `20 Minuten`, `§ 19`).
-- Kurze Sätze, aktive Verben, ein Begriff pro Absicht (ein Knopf heißt überall gleich).
+- When writing German: always use ä ö ü ß, never ae oe ue ss.
+- **No dashes as punctuation** (– or —). Readers recognize them as AI text. Use a comma, colon or period.
+- Non-breaking spaces between number and unit (`890 €`, `29.7 %`, `20 minutes`, `§ 19`).
+- Short sentences, active verbs, one term per intent (a button has the same name everywhere).
 
-## 3. Was „lebendig“ heißt (und was Munir abgelehnt hat)
+## 3. What "alive" means (and what was rejected)
 
-Abgelehnt als „extrem schlecht, gezoomt, nicht lebendig“: ein riesiger Schriftzug über den
-ganzen ersten Bildschirm, harte Kanten, schwere Schrift überall, fast keine Bewegung,
-keine Figuren, nichts reagiert. Ebenfalls abgelehnt: gedeckte, „unmoderne“ Paletten.
+Rejected as "extremely bad, zoomed in, not alive": a huge headline filling the whole first screen,
+hard edges, heavy type everywhere, almost no motion, no figures, nothing reacts. Also rejected:
+muted, "dated" palettes.
 
-Lebendig heißt:
-- **Eine Bühne im ersten Bildschirm**: links Überschrift, ein Satz, zwei Knöpfe. Rechts eine bewegte Szene aus dem Alltag der Zielgruppe (bei Antritt: Chat-Blasen mit typischen Azubi-Sätzen, die nacheinander eintippen), darum schwebende Karten mit Eckdaten, ein drehender runder Stempel.
-- **Runde, weiche Formen** mit einem einheitlichen Radius-System (Pillen für Knöpfe, 22 bis 32 px für Karten).
-- **Eine kräftige Akzentfarbe** zusätzlich zur Grundpalette, als Rollen-Token, nicht verstreut.
-- **Verschiedene Abschnittsformen** statt dreimal drei gleicher Kästen: Zeitleiste, gestapelte Karten, ungleiche Kacheln (eine groß, zwei klein), Zeitstrahl, Pillen, Fragen zum Aufklappen.
-- **Kein Laufband mit Schlagworten** („Feedback geben ✦ Konflikte klären ✦ …“). Munir: „nicht authentisch“. Stattdessen
-  **konkrete Momente** aus dem Alltag der Zielgruppe, mit Monat, Situation in einem Satz und dem passenden Angebot.
-  Die Person steuert die Bewegung selbst (Zeitleiste gleitet beim Scrollen seitwärts, auf dem Handy wischen; oder
-  Karten zum Umdrehen). Vorlage `momente.astro`.
-- Echte Fotos sind das Stärkste. Keine erfundenen. Bis eigene da sind: illustrative Szenen statt Stockfotos.
+Alive means:
+- **A stage in the first screen**: headline, one sentence and two buttons on the left. On the right, a moving scene from the audience's everyday life (for Antritt: chat bubbles with typical apprentice lines typing in one after another), surrounded by floating cards with key facts and a rotating round stamp.
+- **Round, soft shapes** with one consistent radius system (pills for buttons, 22 to 32 px for cards).
+- **One strong accent color** on top of the base palette, used as a role token, not scattered around.
+- **Varied section shapes** instead of three identical boxes three times: timeline, stacked cards, uneven tiles (one large, two small), progress line, pills, expandable FAQs.
+- **No marquee of buzzwords** ("Give feedback ✦ Resolve conflicts ✦ …"). It reads as inauthentic. Instead show **concrete moments** from the audience's life, with month, the situation in one sentence and the matching offer. The visitor controls the motion (timeline slides sideways on scroll, swipe on mobile; or flip cards). Template: `momente.astro`.
+- Real photos are strongest. Never invented ones. Until real ones exist: illustrative scenes instead of stock photos.
 
-## 4. Gestaltungssystem
+## 4. Design system
 
-- **Farben als Rollen**, nicht als Namen: `--bg`, `--ink`, `--flaeche`, `--betont`, `--leit`/`--auf-leit`, `--akzent`/`--auf-akzent`, `--knopf`… Varianten lassen sich dann per Attribut am `<html>` umschalten.
-- **Eine Schriftfamilie mit variabler Breite** (Antritt: Archivo), selbst gehostet, vorgeladen. Breit und fett für Überschriften, normal für Text. Keine Schriften von fremden Servern.
-- **Skalen als Tokens** für Schrift (`--fs-0` bis `--fs-6`, mit `clamp`) und Abstände (`--sp-1` bis `--sp-6`). Keine festen px-Werte im Fließtext.
-- Raster mit `minmax(0, 1fr)`, jede Mehrspalten-Anordnung hat eine Handy-Fassung. Überschriften mit `text-wrap: balance`.
-- Schriftgrößen, die an der Breite einer Karte hängen, über Container-Abfragen (`cqi`) **auf dem Element, in dem der Text steht**, nicht auf der ganzen Karte.
+- **Colors as roles**, not names: `--bg`, `--ink`, `--surface`, `--emphasis`, `--lead`/`--on-lead`, `--accent`/`--on-accent`, `--button`… Variants can then be switched with an attribute on `<html>`.
+- **One variable-width font family** (Antritt: Archivo), self-hosted and preloaded. Wide and bold for headings, regular for body. No fonts from third-party servers.
+- **Scales as tokens** for type (`--fs-0` to `--fs-6`, using `clamp`) and spacing (`--sp-1` to `--sp-6`). No fixed px values in body text.
+- Grids with `minmax(0, 1fr)`; every multi-column layout has a mobile version. Headings with `text-wrap: balance`.
+- Font sizes that depend on a card's width use container queries (`cqi`) **on the element that holds the text**, not on the whole card.
 
-## 5. Bausteine (Vorlagen liegen in `vorlagen/`)
+## 5. Building blocks (templates in `vorlagen/`)
 
-| Baustein | Was er tut | Vorlage |
+| Block | What it does | Template |
 |---|---|---|
-| **Drückbarer Knopf** | farbige Unterkante, hebt sich bei Maus, Farben tauschen, Lichtstreifen, sinkt beim Drücken ein und federt zurück, Klick-Welle ab der Klickstelle, leichter Magnet zur Maus | `knoepfe.css`, Welle und Magnet in `bewegung.ts` |
-| **Reiter mit Pillen** | weiße Pille markiert die aktuelle Seite, zweite Pille gleitet federnd zur Maus; Handy: Menüknopf wird zum X, Einträge fliegen gestaffelt ein, Escape schließt | `header.astro`, `kopf.css` |
-| **Logo mit Bedeutung** | ein Zeichen, das eine Geschichte erzählt und sich bewegt (Antritt: Treppe mit drei Stufen, Punkt springt hinauf, „der springende Punkt“). Beim Laden, bei Berührung, ab und zu ein kleiner Hüpfer | `logo.astro`, `logo.css` |
-| **Erscheinen beim Scrollen** | Elemente gleiten gestaffelt herein (IntersectionObserver, nur `transform` und `opacity`) | `bewegung.ts` |
-| **Zähler** | Zahlen zählen hoch, wenn sie ins Bild kommen, Format über `Intl.NumberFormat('de-DE')` | `bewegung.ts` |
-| **Wortwechsel** | ein Wort in der Bühne wechselt alle 2,8 s | `bewegung.ts` |
-| **Wort für Wort** | ein Leitsatz füllt sich beim Scrollen Wort für Wort | `bewegung.ts` |
-| **Gestapelte Karten** | Karten schieben sich beim Scrollen übereinander (sticky), die verdeckte schrumpft leicht | `bewegung.ts` |
-| **Zeitstrahl** | Linie füllt sich beim Scrollen, Schritte werden markiert | `bewegung.ts` |
-| **Finder / Quiz** | drei Fragen, Empfehlung mit Preis, füllt danach das Kontaktformular vor | `paket-finder.astro` |
-| **Pause-Knopf** | hält alle Dauerbewegung an, merkt sich die Wahl (WCAG 2.2.2) | `bewegung.ts` |
-| **Fortschrittsbalken, Seitenübergänge** | Lesefortschritt unter der Kopfzeile, weiche Übergänge zwischen Seiten, nur CSS | `kopf.css` |
-| **Springender Punkt (Physik)** | echter Sprung: Schwung holen (stauchen), Wurfparabel mit 15 Stützpunkten, strecken im Flug, Landung stauchen, kurz ausfedern. Stufe für Stufe, auch rückwärts, Sprünge in einer Kette (nie zwei gleichzeitig) | `sprung.ts` |
-| **Momente statt Laufband** | Zeitleiste mit echten Situationen, gleitet beim Scrollen seitwärts | `momente.astro` |
-| **Preise zum Anklicken** | Format als Karten, Pakete als Häkchen-Karten mit Regel (Halbtag 1, Tag 2, Jahr alle), Gruppengröße mit Zähler; rechts Preis, der weich umzählt, Preis pro Person, ein einziger Knopf nimmt alles ins Formular mit. Ohne Skript ein normales GET-Formular | `preiswahl.astro` |
-| **Anfrageformular** | zwei Teile mit Nummer, Auswahl als große Chips statt Aufklapplisten, Beschriftung oben, Häkchen bei richtigen Angaben, Fehler erst nach Verlassen oder Senden, übernommene Auswahl wird angesagt | `anfrage.astro` |
-| **Handy-Leiste** | nach dem ersten Bildschirm unten „Ab 890 € · Anfragen“, verschwindet, wo schon ein Anfrageweg sichtbar ist | `bewegung.ts`, `antritt-global.css` |
+| **Pressable button** | colored bottom edge, lifts on hover, colors swap, light streak, sinks in on press and springs back, click ripple from the click point, slight magnet towards the cursor | `knoepfe.css`, ripple and magnet in `bewegung.ts` |
+| **Tabs with pills** | a white pill marks the current page, a second pill glides springily to the cursor; mobile: menu button turns into an X, items fly in staggered, Escape closes | `header.astro`, `kopf.css` |
+| **Logo with meaning** | a mark that tells a story and moves (Antritt: a three-step staircase, a dot jumps up, "the jumping point"). On load, on touch, and now and then a small hop | `logo.astro`, `logo.css` |
+| **Reveal on scroll** | elements glide in staggered (IntersectionObserver, only `transform` and `opacity`) | `bewegung.ts` |
+| **Counters** | numbers count up when they come into view, formatted with `Intl.NumberFormat` | `bewegung.ts` |
+| **Word swap** | one word in the stage changes every 2.8 s | `bewegung.ts` |
+| **Word by word** | a key sentence fills in word by word while scrolling | `bewegung.ts` |
+| **Stacked cards** | cards slide over each other on scroll (sticky), the covered one shrinks slightly | `bewegung.ts` |
+| **Progress line** | a line fills while scrolling, steps get marked | `bewegung.ts` |
+| **Finder / quiz** | three questions, a recommendation with price, then pre-fills the contact form | `paket-finder.astro` |
+| **Pause button** | stops all continuous motion and remembers the choice (WCAG 2.2.2) | `bewegung.ts` |
+| **Progress bar, page transitions** | reading progress under the header, soft transitions between pages, CSS only | `kopf.css` |
+| **Jumping dot (physics)** | a real jump: wind-up (squash), a parabola sampled at 15 points, stretch in flight, squash on landing, a short settle. Step by step, also backwards, jumps chained (never two at once) | `sprung.ts` |
+| **Moments instead of a marquee** | a timeline of real situations that slides sideways on scroll | `momente.astro` |
+| **Clickable pricing** | formats as cards, packages as check cards with rules, group size with a stepper; on the right a price that softly counts to its new value, price per person, a single button carries everything into the form. Without JS a normal GET form | `preiswahl.astro` |
+| **Inquiry form** | two numbered parts, choices as large chips instead of dropdowns, labels on top, check marks for valid input, errors only after leaving a field or submitting, a carried-over selection is announced | `anfrage.astro` |
+| **Mobile bar** | after the first screen a bottom bar "From 890 € · Inquire", hidden wherever an inquiry path is already visible | `bewegung.ts`, `antritt-global.css` |
 
-Regeln für jede Bewegung:
-- Nur `transform`, `opacity`, selten `clip-path`. Nie `transition: all`.
-- Hover nur mit `@media (hover: hover) and (pointer: fine)`.
-- Beim Laden **ein** abgestimmter Auftritt, keine Einzeleffekte überall.
-- `prefers-reduced-motion`: alles still und sichtbar. Ohne Skript: alles sichtbar (Inhalte nie nur per Skript einblenden).
-- Was angehalten wird und eine Einstiegsanimation hat (zum Beispiel ein Logo-Punkt), bekommt beim Anhalten `animation: none`, nicht `paused`, sonst friert es unsichtbar ein.
-- **Bälle und Sprünge** nie als CSS-Keyframes mit wenigen Stützpunkten: das sieht aus, als „springe der Ball komisch hoch“.
-  Mit der Web Animations API eine echte Parabel abtasten (`sprung.ts`), Squash and Stretch, nach dem Ende
-  `style.transform` festschreiben und die Animation verwerfen. Nachmessen: Bahn per `requestAnimationFrame`
-  aufzeichnen, Steigen und Fallen müssen gleichmäßig sein.
-- **Rhythmus:** Mehrere Sprünge hintereinander als EINE Animation auf einem Taktraster bauen (`takt()` in `sprung.ts`),
-  nicht als Kette einzelner Animationen, sonst schwankt das Timing. Antritt: 4/4 bei 125 Schlägen pro Minute,
-  Auftakt von der Seite mit Auftippen auf „und“, Landungen genau auf 1, 2, 3, 4. Bodenkontakt und Flugzeit
-  bei jedem Sprung gleich. Nachmessen: Abstände der Landungen müssen gleich sein (gemessen 476 bis 483 ms).
-- Elemente, die per Skript erscheinen, brauchen ein CSS-Sicherheitsnetz (nach 2,5 s sichtbar, falls das Skript fehlt).
+Rules for every animation:
+- Only `transform`, `opacity`, rarely `clip-path`. Never `transition: all`.
+- Hover only inside `@media (hover: hover) and (pointer: fine)`.
+- **One** orchestrated entrance on load, not separate effects everywhere.
+- `prefers-reduced-motion`: everything still and visible. Without JS: everything visible (never reveal content only via script).
+- Anything that gets paused and has an entrance animation (for example a logo dot) gets `animation: none` when paused, not `paused`, otherwise it freezes invisibly.
+- **Balls and jumps** never as CSS keyframes with few points: it looks like the ball "jumps up weirdly". Sample a real parabola with the Web Animations API (`sprung.ts`), squash and stretch, then commit `style.transform` and discard the animation. Measure it: record the path with `requestAnimationFrame`; rise and fall must be even.
+- **Rhythm:** build several jumps in a row as ONE animation on a beat grid (`takt()` in `sprung.ts`), not as a chain of separate animations, or the timing drifts. Antritt: 4/4 at 125 BPM, an upbeat from the side tapping on "and", landings exactly on 1, 2, 3, 4. Ground contact and flight time equal for every jump. Measure it: the gaps between landings must be equal (measured 476 to 483 ms).
+- Elements that appear via script need a CSS safety net (visible after 2.5 s if the script is missing).
 
-## 5a. Formulare und Auswahl
+## 5a. Forms and choices
 
-Munir: Aufklapplisten (`<select>`) für „Wie viele Azubis?“ sehen „sehr sehr billig“ aus. Leitlinien nach Baymard und web.dev:
+Dropdowns (`<select>`) for questions like "How many people?" look very cheap. Guidelines based on Baymard and web.dev:
 
-- **Wenige feste Möglichkeiten (bis etwa 6) als große Chips oder Karten**, nicht als Aufklappliste. Echte `radio`/`checkbox`
-  bleiben darunter (unsichtbar, aber fokussierbar), Fokusring über `:focus-visible + span` oder `:has()`.
-- **Beschriftung über dem Feld**, nie Platzhalter als Beschriftung. Beispiele als Hinweiszeile unter der Beschriftung.
-- **Prüfen erst beim Verlassen** eines Felds (leer verlassen ist kein Fehler) oder beim Senden; danach bei jeder Eingabe.
-  Fehler verschwinden sofort nach der Korrektur, richtige Angaben bekommen ein kleines Häkchen.
-- Felder mindestens 48 px hoch, Schrift mindestens 16 px (sonst zoomt iOS), `autocomplete`, `inputmode`, `spellcheck=false` bei E-Mail.
-- In Teile gliedern (1 Ihr Anliegen, 2 Ihre Kontaktdaten), Zusagen direkt am Knopf („Antwort in zwei Werktagen“).
-- Was vorher gewählt wurde (Preisauswahl, Finder), über die Adresszeile mitnehmen und **ansagen**: „Ihre Auswahl ist schon eingetragen. Sie können alles noch ändern.“
-- Preise: **alles anklickbar**, ein Ergebnisfeld, ein Knopf. Nicht drei Preiskästen, aus denen man nichts mitnehmen kann.
-- Globale Regel `[hidden] { display: none !important; }` setzen. Sonst überschreibt `display: flex` das Attribut und
-  Fehlermeldungen stehen von Anfang an da (bei Antritt passiert).
+- **A few fixed options (up to about 6) as large chips or cards**, not a dropdown. Real `radio`/`checkbox` inputs stay underneath (invisible but focusable), focus ring via `:focus-visible + span` or `:has()`.
+- **Label above the field**, never a placeholder as the label. Examples go in a hint line under the label.
+- **Validate on blur** (leaving a field empty is not an error) or on submit; after that on every input. Errors disappear right after correction, valid input gets a small check mark.
+- Fields at least 48 px high, font at least 16 px (otherwise iOS zooms), `autocomplete`, `inputmode`, `spellcheck=false` for email.
+- Split into parts (1 Your request, 2 Your contact details), promises right at the button ("Reply within two business days").
+- Carry earlier choices (pricing, finder) over via the URL and **announce them**: "Your selection is already filled in. You can still change everything."
+- Pricing: **everything clickable**, one result field, one button. Not three price boxes you cannot take anything from.
+- Set the global rule `[hidden] { display: none !important; }`. Otherwise `display: flex` overrides the attribute and error messages show from the start (this happened on Antritt).
 
-## 6. Psychologische Prüfung der Texte
+## 6. Psychological check of the copy
 
-Jede Seite zweimal lesen: als **Entscheider, der bezahlt**, und als **Nutzer**.
+Read every page twice: as the **decision maker who pays**, and as the **user**.
 
-1. **Nicht anklagen.** Kein Satz, der dem Käufer unterstellt, er mache etwas falsch („Für den Rest gibt es keinen Plan“ wurde zu „Der Rest passiert nebenbei“). Keine Beispiele, in denen der Käufer der Böse ist.
-2. **Können statt Erdulden** („mit Kritik umgehen“ statt „Kritik aushalten“).
-3. **Preis greifbar machen:** Preis pro Person, echte Ersparnis bei Paketen, Festpreise vor der Anfrage.
-4. **Hürde senken direkt am Knopf:** „kostenlos, 20 Minuten, ohne Verpflichtung“.
-5. **Einwände beantworten** in einem Fragen-Abschnitt, bevor sie die Entscheidung bremsen.
-6. **Ehrliche Grenze** nach Zahlen oder Versprechen („Ein Halbtag löst das nicht allein …“).
-7. **Kleine Zusage vor der großen:** ein Finder oder Quiz, das danach das Formular vorausfüllt.
-8. **Verboten:** erfundene Kundenstimmen, Logos, Zahlen, Countdown-Zähler, künstliche Knappheit, „nur heute“. Jede Zahl hat eine Quelle, am Original nachgelesen.
+1. **Don't accuse.** No sentence implying the buyer is doing something wrong. No examples where the buyer is the bad guy.
+2. **Ability over endurance** ("handle criticism" instead of "put up with criticism").
+3. **Make the price tangible:** price per person, real savings on packages, fixed prices before the inquiry.
+4. **Lower the barrier right at the button:** "free, 20 minutes, no obligation".
+5. **Answer objections** in a FAQ section before they slow the decision.
+6. **An honest limit** after numbers or promises ("A half day alone won't solve this …").
+7. **A small commitment before the big one:** a finder or quiz that then pre-fills the form.
+8. **Forbidden:** invented testimonials, logos or numbers, countdown timers, artificial scarcity, "today only". Every number has a source, checked against the original.
 
-## 7. Recht und Daten (Kurzfassung)
+## 7. Law and data (short version)
 
-- Keine Tracker, keine Cookies, kein Meta-Pixel, keine Schriften oder Skripte von fremden Servern ohne Not.
-- Keine unverlangten Werbe-E-Mails (§ 7 Abs. 2 UWG), auch nicht an Firmen.
-- Impressum und Datenschutz vor jeder Veröffentlichung, `noindex` bis zur Freigabe.
-- Fremde Websites nie 1:1 kopieren, nur Techniken übernehmen und Quellen nennen.
+- No trackers, no cookies, no Meta pixel, no fonts or scripts from third-party servers without need.
+- No unsolicited marketing emails (in Germany § 7 (2) UWG), not even to companies.
+- Legal notice (Impressum) and privacy policy before any launch, `noindex` until approved.
+- Never copy other websites 1:1; only adopt techniques and credit sources.
 
-## 8. Prüfablauf nach jeder Änderung
+## 8. Verification routine after every change
 
-1. Bauen ohne Fehler, keine Fehler in der Browser-Konsole.
-2. **Kontrast** jeder Textstelle ≥ 4,5:1 (große Schrift 3:1), gemessen per Skript über alle Textknoten, halbtransparente Hintergründe gemischt. Skript: `vorlagen/pruefung.js`.
-3. **Breiten 320, 390, 768, 1280, 1440**: kein Text ragt aus der Seite **und keiner aus seinem eigenen Kasten** (der zweite Fall wurde bei Antritt erst spät gefunden).
-4. Alle internen Links und Sprungziele erreichbar.
-5. Interaktionen durchspielen: Formular leer, falsch, richtig; Finder alle Wege; Menü mit Tastatur und Escape; Pause-Knopf.
-6. **Ohne Skript** (iframe mit `sandbox="allow-same-origin"`) und **mit weniger Bewegung** (`chrome --headless --force-prefers-reduced-motion --screenshot`).
-7. Selbst ansehen: Screenshots auf 1440 und 390, Animationen Bild für Bild (Animation pausieren, `animation-delay` negativ setzen).
-8. Fallen beim Prüfen:
-   - In **Hintergrund-Tabs hält Chrome Animationen und Übergänge an**. Vor Messungen `document.getAnimations().forEach(a => a.finish())` und Übergänge abschalten, sonst wirken Dinge unsichtbar.
-   - Lange Prüfungen (viele iframes) im Hintergrund starten, Ergebnis in `window` ablegen und später abholen.
-   - Unsichtbarer Vorlesetext (`.unsichtbar`) und waagerechte Wischspuren erzeugen Fehlalarme beim Überstand.
-   - Das Prüfskript nur einmal pro geladener Seite einfügen, sonst bleibt das alte Ergebnis stehen.
-   - Entwurfs-Umschalter (Variante A/B) mitprüfen: Bei Antritt hat genau der auf 320 px die Seite seitlich verschoben.
-   - Dateien mit Windows-Zeilenenden: bei Problemen mit dem Edit-Werkzeug zeilenbasiert arbeiten.
-   - Kommt das Ergebnis nicht wie erwartet, **messen statt raten**.
+1. Build without errors, no errors in the browser console.
+2. **Contrast** of every text ≥ 4.5:1 (large text 3:1), measured by script over all text nodes, with semi-transparent backgrounds blended. Script: `vorlagen/pruefung.js`.
+3. **Widths 320, 390, 768, 1280, 1440**: no text overflows the page **and none overflows its own box** (the second case was found late on Antritt).
+4. All internal links and anchors reachable.
+5. Play through interactions: form empty, wrong, right; finder all paths; menu with keyboard and Escape; pause button.
+6. **Without JS** (iframe with `sandbox="allow-same-origin"`) and **with reduced motion** (`chrome --headless --force-prefers-reduced-motion --screenshot`).
+7. Look yourself: screenshots at 1440 and 390, animations frame by frame (pause the animation, set a negative `animation-delay`).
+8. Pitfalls while checking:
+   - **Chrome pauses animations and transitions in background tabs.** Before measuring, run `document.getAnimations().forEach(a => a.finish())` and disable transitions, otherwise things look invisible.
+   - Start long checks (many iframes) in the background, store the result on `window` and collect it later.
+   - Invisible screen-reader text and horizontal swipe tracks cause false overflow alarms.
+   - Inject the check script only once per loaded page, otherwise the old result stays.
+   - Check draft toggles (variant A/B) too: on Antritt exactly that toggle shifted the page sideways at 320 px.
+   - Files with Windows line endings: if the edit tool struggles, work line by line.
+   - If a result is not as expected, **measure instead of guessing**.
 
-## 9. Vorlagen
+## 9. Templates
 
-Alle Dateien in `vorlagen/` sind echter, geprüfter Code aus Antritt. Sie zeigen **wie**, nicht
-**was**: Farben, Texte und das Logo-Motiv für das neue Projekt anpassen. Das vollständige
-Beispiel ist das Antritt-Projekt
-(Astro-Projekt; Vorschau-Eintrag `antritt-website` in der dortigen `.claude/launch.json`).
-Ein Blick auf die laufende Seite zeigt mehr als jede Beschreibung.
+All files in `vorlagen/` are real, tested code from Antritt. They show **how**, not **what**:
+adapt colors, copy and the logo motif for the new project. File names are German
+(`knoepfe` = buttons, `bewegung` = motion, `sprung` = jump, `kopf` = header,
+`preiswahl` = pricing, `anfrage` = inquiry, `pruefung` = check). Looking at a running page
+shows more than any description.
