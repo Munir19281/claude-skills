@@ -49,7 +49,7 @@ Alive means:
 - **Round, soft shapes** with one consistent radius system (pills for buttons, 22 to 32 px for cards).
 - **One strong accent color** on top of the base palette, used as a role token, not scattered around.
 - **Varied section shapes** instead of three identical boxes three times: timeline, stacked cards, uneven tiles (one large, two small), progress line, pills, expandable FAQs.
-- **No marquee of buzzwords** ("Give feedback ✦ Resolve conflicts ✦ …"). It reads as inauthentic. Instead show **concrete moments** from the audience's life, with month, the situation in one sentence and the matching offer. The visitor controls the motion (timeline slides sideways on scroll, swipe on mobile; or flip cards). Template: `momente.astro`.
+- **No marquee of buzzwords** ("Give feedback ✦ Resolve conflicts ✦ …"). It reads as inauthentic. Instead show **concrete moments** from the audience's life, with month, the situation in one sentence and the matching offer. The visitor controls the motion (timeline slides sideways on scroll, swipe on mobile; or flip cards). Original file: `momente.astro`.
 - Real photos are strongest. Never invented ones. Until real ones exist: illustrative scenes instead of stock photos.
 
 ## 4. Design system
@@ -60,9 +60,9 @@ Alive means:
 - Grids with `minmax(0, 1fr)`; every multi-column layout has a mobile version. Headings with `text-wrap: balance`.
 - Font sizes that depend on a card's width use container queries (`cqi`) **on the element that holds the text**, not on the whole card.
 
-## 5. Building blocks (templates in `vorlagen/`)
+## 5. Building blocks
 
-| Block | What it does | Template |
+| Block | What it does | Original file |
 |---|---|---|
 | **Pressable button** | colored bottom edge, lifts on hover, colors swap, light streak, sinks in on press and springs back, click ripple from the click point, slight magnet towards the cursor | `knoepfe.css`, ripple and magnet in `bewegung.ts` |
 | **Tabs with pills** | a white pill marks the current page, a second pill glides springily to the cursor; mobile: menu button turns into an X, items fly in staggered, Escape closes | `header.astro`, `kopf.css` |
@@ -128,7 +128,7 @@ Read every page twice: as the **decision maker who pays**, and as the **user**.
 ## 8. Verification routine after every change
 
 1. Build without errors, no errors in the browser console.
-2. **Contrast** of every text ≥ 4.5:1 (large text 3:1), measured by script over all text nodes, with semi-transparent backgrounds blended. Script: `vorlagen/pruefung.js`.
+2. **Contrast** of every text ≥ 4.5:1 (large text 3:1), measured by script over all text nodes, with semi-transparent backgrounds blended. Write the script once and reuse it.
 3. **Widths 320, 390, 768, 1280, 1440**: no text overflows the page **and none overflows its own box** (the second case was found late on Antritt).
 4. All internal links and anchors reachable.
 5. Play through interactions: form empty, wrong, right; finder all paths; menu with keyboard and Escape; pause button.
@@ -143,10 +143,9 @@ Read every page twice: as the **decision maker who pays**, and as the **user**.
    - Files with Windows line endings: if the edit tool struggles, work line by line.
    - If a result is not as expected, **measure instead of guessing**.
 
-## 9. Templates
+## 9. About the file names
 
-All files in `vorlagen/` are real, tested code from Antritt. They show **how**, not **what**:
-adapt colors, copy and the logo motif for the new project. File names are German
-(`knoepfe` = buttons, `bewegung` = motion, `sprung` = jump, `kopf` = header,
-`preiswahl` = pricing, `anfrage` = inquiry, `pruefung` = check). Looking at a running page
-shows more than any description.
+The file names in section 5 (`knoepfe.css`, `bewegung.ts`, `sprung.ts` …) refer to the original
+project and are **not included** in this repo. They show how the code can be split up. Build each
+block fresh for the new project, following the descriptions above, with its own colors, copy and
+logo motif.

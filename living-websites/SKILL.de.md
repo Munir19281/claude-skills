@@ -56,7 +56,7 @@ Lebendig heißt:
 - **Kein Laufband mit Schlagworten** („Feedback geben ✦ Konflikte klären ✦ …“). Munir: „nicht authentisch“. Stattdessen
   **konkrete Momente** aus dem Alltag der Zielgruppe, mit Monat, Situation in einem Satz und dem passenden Angebot.
   Die Person steuert die Bewegung selbst (Zeitleiste gleitet beim Scrollen seitwärts, auf dem Handy wischen; oder
-  Karten zum Umdrehen). Vorlage `momente.astro`.
+  Karten zum Umdrehen). Datei im Original: `momente.astro`.
 - Echte Fotos sind das Stärkste. Keine erfundenen. Bis eigene da sind: illustrative Szenen statt Stockfotos.
 
 ## 4. Gestaltungssystem
@@ -67,9 +67,9 @@ Lebendig heißt:
 - Raster mit `minmax(0, 1fr)`, jede Mehrspalten-Anordnung hat eine Handy-Fassung. Überschriften mit `text-wrap: balance`.
 - Schriftgrößen, die an der Breite einer Karte hängen, über Container-Abfragen (`cqi`) **auf dem Element, in dem der Text steht**, nicht auf der ganzen Karte.
 
-## 5. Bausteine (Vorlagen liegen in `vorlagen/`)
+## 5. Bausteine
 
-| Baustein | Was er tut | Vorlage |
+| Baustein | Was er tut | Datei im Original |
 |---|---|---|
 | **Drückbarer Knopf** | farbige Unterkante, hebt sich bei Maus, Farben tauschen, Lichtstreifen, sinkt beim Drücken ein und federt zurück, Klick-Welle ab der Klickstelle, leichter Magnet zur Maus | `knoepfe.css`, Welle und Magnet in `bewegung.ts` |
 | **Reiter mit Pillen** | weiße Pille markiert die aktuelle Seite, zweite Pille gleitet federnd zur Maus; Handy: Menüknopf wird zum X, Einträge fliegen gestaffelt ein, Escape schließt | `header.astro`, `kopf.css` |
@@ -144,7 +144,7 @@ Jede Seite zweimal lesen: als **Entscheider, der bezahlt**, und als **Nutzer**.
 ## 8. Prüfablauf nach jeder Änderung
 
 1. Bauen ohne Fehler, keine Fehler in der Browser-Konsole.
-2. **Kontrast** jeder Textstelle ≥ 4,5:1 (große Schrift 3:1), gemessen per Skript über alle Textknoten, halbtransparente Hintergründe gemischt. Skript: `vorlagen/pruefung.js`.
+2. **Kontrast** jeder Textstelle ≥ 4,5:1 (große Schrift 3:1), gemessen per Skript über alle Textknoten, halbtransparente Hintergründe gemischt. Das Skript einmal schreiben und wiederverwenden.
 3. **Breiten 320, 390, 768, 1280, 1440**: kein Text ragt aus der Seite **und keiner aus seinem eigenen Kasten** (der zweite Fall wurde bei Antritt erst spät gefunden).
 4. Alle internen Links und Sprungziele erreichbar.
 5. Interaktionen durchspielen: Formular leer, falsch, richtig; Finder alle Wege; Menü mit Tastatur und Escape; Pause-Knopf.
@@ -159,10 +159,9 @@ Jede Seite zweimal lesen: als **Entscheider, der bezahlt**, und als **Nutzer**.
    - Dateien mit Windows-Zeilenenden: bei Problemen mit dem Edit-Werkzeug zeilenbasiert arbeiten.
    - Kommt das Ergebnis nicht wie erwartet, **messen statt raten**.
 
-## 9. Vorlagen
+## 9. Zu den Dateinamen
 
-Alle Dateien in `vorlagen/` sind echter, geprüfter Code aus Antritt. Sie zeigen **wie**, nicht
-**was**: Farben, Texte und das Logo-Motiv für das neue Projekt anpassen. Das vollständige
-Beispiel ist das Antritt-Projekt
-(Astro-Projekt; Vorschau-Eintrag `antritt-website` in der dortigen `.claude/launch.json`).
-Ein Blick auf die laufende Seite zeigt mehr als jede Beschreibung.
+Die Dateinamen in Abschnitt 5 (`knoepfe.css`, `bewegung.ts`, `sprung.ts` …) stammen aus dem
+Originalprojekt und sind **nicht** in diesem Repo enthalten. Sie zeigen, wie sich der Code aufteilen
+lässt. Jeden Baustein für das neue Projekt neu bauen, nach den Beschreibungen oben, mit eigenen
+Farben, Texten und eigenem Logo-Motiv.
